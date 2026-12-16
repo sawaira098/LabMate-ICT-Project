@@ -1,0 +1,38 @@
+SLIDE 1: LabMate
+University Computer Lab Support Portal
+ICT Website Project | CSC-114
+Sawaira Salman | Individual project prototype
+
+SLIDE 2: The problem
+Lab information can be scattered.
+Students may not know where to report a technical issue.
+Basic lab guidance is not always easy to find quickly.
+
+SLIDE 3: The proposed solution
+LabMate brings lab information, facilities, rules, FAQs and a support request form into one simple website.
+
+SLIDE 4: Who will use it?
+University students, especially new students and students attending practical sessions.
+Lab supervisors and IT support staff are secondary stakeholders.
+
+SLIDE 5: Website pages
+Home · About · Computer Labs · Facilities · Rules & FAQs · Support Request
+
+SLIDE 6: Main features
+Responsive navigation
+Search/filter for sample labs
+Expandable FAQ answers
+Support form with browser-side validation
+
+SLIDE 7: Technology used
+HTML5 — page structure
+CSS3 — layout and responsive design
+JavaScript — interactions and validation
+GitHub — version control and publishing
+
+SLIDE 8: Scope and next steps
+This is a front-end academic prototype, not a live university service.
+Verify campus information, test on devices, validate code and publish after instructor approval.
+
+SLIDE 9: Thank you
+A helpful learning space is not only about computers. It is about making students feel supported.

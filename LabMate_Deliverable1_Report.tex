@@ -1,0 +1,177 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{mathptmx}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{xcolor}
+\onehalfspacing
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=blue}
+\title{\textbf{LabMate: University Computer Lab Support Portal}\\[0.5em]\large ICT Website Project — Deliverable 1\\CSC-114 Introduction to Information and Communication Technology}
+\author{Sawaira Salman\\Individual Project Submission\\Student ID: \textit{[Add official student ID]}}
+\date{Fall 2026}
+\begin{document}
+\maketitle
+\begin{center}
+Bahria University, Islamabad\\
+Department of Computer Science\\
+\textbf{Project status: Individual submission — instructor approval required}
+\end{center}
+\newpage
+\tableofcontents
+\newpage
+
+\section{Introduction}
+\subsection{Organisation and proposed service}
+LabMate is a proposed web-based information and support portal for students who use university computer laboratories. It is designed around a familiar student need: finding reliable lab information without having to search through several notices or ask different people for every small question. The website brings sample lab descriptions, facilities, basic usage guidance, frequently asked questions and a technical support request form into one place.
+
+LabMate is an academic prototype rather than an official university service. The lab names and facility descriptions used in the prototype are examples. They must be checked and replaced with verified information before the website is presented as describing a real campus.
+
+\subsection{Problem statement}
+Students use computer laboratories for programming practice, assignments, research and other practical activities. However, information about lab locations, facilities, usage rules and the process for reporting technical problems may be spread across notices or communicated informally. This can make it difficult for a student to know where to look, especially when they are new to a campus or using a lab for the first time.
+
+Three specific problems are addressed by the proposed website:
+\begin{enumerate}[label=\arabic*.]
+\item \textbf{Scattered information:} Students may need to ask multiple people or check different sources to find basic lab details. This takes time and can cause confusion before a practical session.
+\item \textbf{Unclear support route:} When a computer or facility has a problem, students may not know what information to provide or whom to contact. A clear request form can help them describe the issue in an organised way.
+\item \textbf{Limited quick guidance:} Students may be unsure about common lab rules, equipment use or basic steps to follow when a problem occurs. A short FAQ and rules section can make this guidance easier to access.
+\end{enumerate}
+The proposed solution is a simple, responsive website that places these information points in a consistent structure. It does not claim to provide live room availability or connect to the university's internal systems.
+
+\subsection{Objectives}
+The objectives of LabMate are:
+\begin{itemize}
+\item To provide a single, easy-to-navigate place for sample computer-lab information.
+\item To explain common facilities and responsible lab practices in clear language.
+\item To provide a browser-based form that checks whether a support request is complete.
+\item To make the website usable on desktop and mobile screens.
+\item To apply semantic HTML, external CSS and JavaScript in a practical first-semester project.
+\end{itemize}
+
+\subsection{Target users}
+The primary users are university students who attend computer-lab sessions. New students may use the website to understand basic lab facilities and rules. Returning students may use the lab search, FAQs or support form. Lab supervisors or IT support staff are secondary stakeholders because they may review the information and advise on the correct support process. The prototype does not include a staff login or administrative dashboard.
+
+\subsection{Project scope}
+The first version includes six pages: Home, About, Computer Labs, Facilities, Rules and FAQs, and Request Technical Support. It includes a shared navigation bar and footer, a responsive layout, a searchable sample lab list, an FAQ accordion and client-side form validation. It does not include user accounts, online booking, live equipment monitoring, a database, email delivery or an actual ticket-management system. These features are outside the scope of this front-end prototype.
+
+\section{Requirements Analysis}
+\subsection{Functional requirements}
+The website shall:
+\begin{enumerate}[label=FR\arabic*.]
+\item Display an introduction to the LabMate service on the Home page.
+\item Provide an About page explaining the purpose, users and limits of the project.
+\item Display sample computer-lab descriptions on the Computer Labs page.
+\item Allow users to filter the sample lab cards using a text search.
+\item Display a facilities table with the purpose of common lab resources.
+\item Present basic lab etiquette and frequently asked questions.
+\item Allow a user to expand and collapse FAQ answers.
+\item Provide a support request form with name, email, lab, issue type and issue description fields.
+\item Check required fields and show clear validation messages before accepting the demo form.
+\item Provide consistent navigation between all website pages.
+\end{enumerate}
+
+\subsection{Non-functional requirements}
+\begin{enumerate}[label=NFR\arabic*.]
+\item \textbf{Usability:} Navigation labels and page content should be clear to a first-time student.
+\item \textbf{Responsiveness:} The layout should adapt to mobile, tablet and desktop screen widths.
+\item \textbf{Performance:} Pages should load quickly by using lightweight HTML, CSS and JavaScript without unnecessary libraries.
+\item \textbf{Accessibility:} Form fields should have visible labels, images should have alternative text if added, and interactive controls should expose their state where practical.
+\item \textbf{Privacy:} The prototype should not request passwords or sensitive personal information and should clearly state that the form does not transmit data.
+\item \textbf{Maintainability:} Shared styling and interactions should be kept in external CSS and JavaScript files to make updates easier.
+\end{enumerate}
+
+\subsection{User stories}
+\begin{itemize}
+\item As a new student, I want to read about the computer labs, so that I can understand the type of work each lab is intended for.
+\item As a student preparing for a practical, I want to search the sample lab list, so that I can find relevant information quickly.
+\item As a student facing a technical issue, I want to complete a support request form, so that I can describe the issue in an organised way.
+\item As a student using a phone, I want the navigation and content to fit a small screen, so that I can use the website while on campus.
+\end{itemize}
+
+\subsection{ICT requirements}
+\subsubsection{Requirements for users}
+A user needs a desktop computer, laptop, tablet or smartphone capable of running a modern web browser. Suitable operating systems include Windows, macOS, Linux, Android or iOS with a supported browser such as Chrome, Firefox, Edge or Safari. An Internet connection is required when the site is hosted online. If the prototype files are opened locally, a browser can display the static pages without a network connection.
+
+\subsubsection{Requirements for the organisation}
+The organisation would need a computer and Internet access for the person responsible for maintaining website content. A modern operating system, a code editor such as Visual Studio Code, a web browser for testing, and access to a hosting platform such as GitHub Pages would be sufficient for a small static website. A real operational support system would require an approved process for receiving, reviewing and responding to support requests. That process is not implemented in this prototype.
+
+\subsubsection{Software and web concepts}
+The website is built with HTML5 for page structure, CSS3 for presentation and JavaScript for browser-side interactions. When hosted, a user enters or opens the website URL in a browser. The browser acts as the client and requests the website files from the hosting server using HTTP or HTTPS. The server responds with the requested files, which the browser renders as a web page. The prototype form performs validation in the browser and does not send the entered information to a server.
+
+\section{Planning and Design}
+\subsection{Site map}
+The proposed site structure is:
+\begin{center}
+Home\\
+$\vert$\\
+\begin{tabular}{c c c}
+About & Computer Labs & Facilities\\
+Rules \& FAQs & Support Request & 
+\end{tabular}
+\end{center}
+All six pages share the same navigation bar and footer. The Home page links users to the main sections.
+
+\subsection{Page wireframes}
+The following low-fidelity descriptions define the layout of every page:
+\begin{itemize}
+\item \textbf{Home:} Header and navigation; large introductory heading and short description; primary link to Computer Labs; three information cards; short closing statement; footer.
+\item \textbf{About:} Shared header; project introduction; purpose and problem explanation; objectives list; prototype limitation note; footer.
+\item \textbf{Computer Labs:} Shared header; page title and introduction; search input; three sample lab cards; no-results message; prototype information note; footer.
+\item \textbf{Facilities:} Shared header; page title; facilities table; practical-use checklist; footer.
+\item \textbf{Rules and FAQs:} Shared header; lab etiquette list; FAQ questions with expandable answers; footer.
+\item \textbf{Support Request:} Shared header; short explanation; labelled form fields; validation messages; privacy note; footer.
+\end{itemize}
+The implementation uses the same spacing, typography, navigation and footer across all pages to maintain consistency.
+
+\subsection{Colour palette and typography}
+The visual design uses a restrained palette: warm off-white for the page background, white for content surfaces, dark charcoal for primary text, muted navy for links and buttons, soft grey for section backgrounds, and a small warm-brown accent for labels. Arial/Helvetica is used as a widely available sans-serif font. The intention is to keep the interface calm, readable and suitable for an academic service.
+
+\subsection{Folder structure}
+\begin{verbatim}
+LabMate/
+  README.md
+  website/
+    index.html
+    about.html
+    labs.html
+    facilities.html
+    rules.html
+    support.html
+    style.css
+    script.js
+\end{verbatim}
+
+\subsection{Tools}
+The planned tools are Visual Studio Code for editing, a modern browser for testing, Git and GitHub for version control, Overleaf for the LaTeX report, and W3C HTML/CSS validators for checking markup and styles. Wireframes can be refined using a simple drawing tool or hand sketches.
+
+\subsection{Individual work plan}
+The assignment brief describes groups of three. This report records the actual working arrangement as an individual project because the student has stated that she is working alone. Instructor approval is required before submission; this report does not assume that the group-size rule has been waived.
+
+\begin{longtable}{|p{0.13\textwidth}|p{0.75\textwidth}|}
+\hline
+\textbf{Week} & \textbf{Planned individual activity}\\ \hline
+Week 1 & Confirm topic and obtain instructor approval for individual work. Review requirements and identify target users.\\ \hline
+Week 2 & Complete the problem statement, requirements, user stories and ICT requirements.\\ \hline
+Week 3 & Prepare the sitemap, page wireframes and visual style.\\ \hline
+Week 4 & Build the HTML pages and shared CSS layout.\\ \hline
+Week 5 & Add JavaScript interactions and form validation.\\ \hline
+Week 6 & Test on phone and desktop, fix issues, validate code and prepare the report.\\ \hline
+Week 7 & Publish through GitHub Pages if approved, prepare a short demo video and practise the viva.\\ \hline
+\end{longtable}
+
+\subsection{Work allocation}
+All project tasks are assigned to the individual student: topic research, requirements analysis, sitemap and wireframes, HTML development, CSS styling, JavaScript functionality, testing, documentation, GitHub management and presentation. This reflects the actual arrangement and does not create fictional group members.
+
+\section*{References}
+\begin{enumerate}
+\item WHATWG, ``HTML Living Standard,'' \url{https://html.spec.whatwg.org/}, accessed 16 December 2026.
+\item MDN Web Docs, ``HTML: HyperText Markup Language,'' \url{https://developer.mozilla.org/en-US/docs/Web/HTML}, accessed 16 December 2026.
+\item MDN Web Docs, ``CSS: Cascading Style Sheets,'' \url{https://developer.mozilla.org/en-US/docs/Web/CSS}, accessed 16 December 2026.
+\item MDN Web Docs, ``JavaScript,'' \url{https://developer.mozilla.org/en-US/docs/Web/JavaScript}, accessed 16 December 2026.
+\item W3C, ``Markup Validation Service,'' \url{https://validator.w3.org/}, accessed 16 December 2026.
+\end{enumerate}
+\end{document}
