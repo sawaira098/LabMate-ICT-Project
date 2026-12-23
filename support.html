@@ -1,7 +1,154 @@
+
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>LabMate | Support</title><link rel="stylesheet" href="style.css"></head>
-<body><header class="site-header"><a class="brand" href="index.html">LabMate<span>.</span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="labs.html">Computer Labs</a><a href="facilities.html">Facilities</a><a href="rules.html">Rules & FAQs</a><a class="active" href="support.html">Support</a></nav></header>
-<main class="page"><p class="eyebrow">We can start with a clear report</p><h1>Request technical support</h1><p class="lead">Use this sample form to describe a lab issue. This prototype checks the form in your browser; it does not send information to university staff.</p>
-<form id="supportForm" novalidate><div class="form-grid"><div class="field"><label for="studentName">Your name</label><input id="studentName" name="studentName" required minlength="2"><small class="error" id="nameError"></small></div><div class="field"><label for="studentEmail">Email address</label><input id="studentEmail" name="studentEmail" type="email" required><small class="error" id="emailError"></small></div><div class="field"><label for="labChoice">Lab</label><select id="labChoice" name="labChoice" required><option value="">Choose a lab</option><option>Programming Lab</option><option>General Computing Lab</option><option>Design & Multimedia Lab</option><option>Other / Not sure</option></select><small class="error" id="labError"></small></div><div class="field"><label for="issueType">Issue type</label><select id="issueType" name="issueType" required><option value="">Choose an issue</option><option>Computer not starting</option><option>Software issue</option><option>Internet connection</option><option>Keyboard / mouse</option><option>Other</option></select><small class="error" id="issueError"></small></div><div class="field full"><label for="issueDetails">Describe the issue</label><textarea id="issueDetails" name="issueDetails" rows="5" required minlength="10" placeholder="Please explain what happened..."></textarea><small class="error" id="detailsError"></small></div></div><button class="button" type="submit">Check request</button><p id="formMessage" class="form-message" role="status" aria-live="polite"></p></form>
-<section class="note"><strong>Privacy reminder</strong><p>Do not enter passwords or sensitive personal information in support forms.</p></section></main>
-<footer><span>LabMate · Student-focused lab information</span><a href="index.html">Back to home</a></footer><script src="script.js"></script></body></html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Support | LabMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav-wrap">
+<nav class="nav">
+    <a class="brand" href="index.html">
+        <span class="brand-mark">⚗</span>
+        <span>Lab<span>Mate</span></span>
+    </a>
+
+    <button class="menu-btn" aria-label="Open menu">☰</button>
+
+    <div class="links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="labs.html">Labs</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="rules.html">Rules</a>
+        <a class="active" href="support.html">Support</a>
+    </div>
+
+    <a class="nav-cta" href="labs.html">Explore Labs →</a>
+</nav>
+</header>
+
+<main>
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">WE ARE HERE TO HELP</span>
+        <h1>Student Support Center</h1>
+        <p>
+            Have a question about computer laboratories,
+            equipment or resources? Get in touch with us.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+<div class="container split">
+
+    <div>
+        <span class="eyebrow">CONTACT & GUIDANCE</span>
+        <h2 style="font:800 34px Manrope;color:#10244e">
+            How Can We Help You?
+        </h2>
+
+        <p style="color:#61708a;line-height:1.8">
+            LabMate provides an information space for students
+            to explore laboratory resources and seek guidance
+            about common computer lab related questions.
+        </p>
+
+        <div class="feature" style="margin-top:25px">
+            <div class="feature-icon">💻</div>
+            <h3>Technical Information</h3>
+            <p>Explore information about computer equipment and software.</p>
+        </div>
+
+        <div class="feature" style="margin-top:15px">
+            <div class="feature-icon">📚</div>
+            <h3>Student Guidance</h3>
+            <p>Find useful laboratory information and guidelines.</p>
+        </div>
+    </div>
+
+    <div class="feature support-form-card">
+        <span class="eyebrow">SEND A MESSAGE</span>
+        <h2>Contact Us</h2>
+
+        <form id="supportForm">
+
+            <label for="studentName">Full Name</label>
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter your name"
+                required>
+
+            <label for="studentEmail">Email Address</label>
+            <input
+                type="email"
+                id="studentEmail"
+                placeholder="Enter your email"
+                required>
+
+            <label for="subject">Subject</label>
+            <input
+                type="text"
+                id="subject"
+                placeholder="Enter subject"
+                required>
+
+            <label for="studentMessage">Your Message</label>
+            <textarea
+                id="studentMessage"
+                rows="5"
+                placeholder="Write your question here..."
+                required></textarea>
+
+            <button type="submit" class="btn">
+                Submit Message →
+            </button>
+
+            <p id="formNotice" style="display:none;color:#1769d2;margin-top:15px">
+            </p>
+
+        </form>
+    </div>
+
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<div class="container">
+    <div class="footer-grid">
+        <div>
+            <h3>⚗ LabMate</h3>
+            <p>Your University Computer Laboratory Information Portal.</p>
+        </div>
+
+        <div>
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="labs.html">Labs</a>
+            <a href="facilities.html">Facilities</a>
+        </div>
+
+        <div>
+            <h4>Information</h4>
+            <a href="about.html">About</a>
+            <a href="rules.html">Rules</a>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © <span data-year></span> LabMate | University ICT Project
+    </div>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
