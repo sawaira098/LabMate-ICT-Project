@@ -1,0 +1,135 @@
+
+/* LabMate Website Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f7;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #263746;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #dce3e8;
+    margin-top: 8px;
+}
+
+/* Navigation Bar */
+
+nav {
+    background-color: #ffffff;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+nav a {
+    color: #263746;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #64849b;
+}
+
+/* Main Sections */
+
+section {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+section h2 {
+    color: #263746;
+    margin-bottom: 18px;
+    font-size: 26px;
+}
+
+/* Lab Cards */
+
+.lab-card {
+    background-color: #eef1f3;
+    padding: 22px;
+    margin: 18px 0;
+    border-left: 4px solid #526d82;
+    border-radius: 6px;
+}
+
+.lab-card h3 {
+    color: #263746;
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+
+button {
+    background-color: #263746;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #526d82;
+}
+
+/* Footer */
+
+footer {
+    background-color: #263746;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 22px;
+    }
+}
