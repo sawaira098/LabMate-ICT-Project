@@ -1,8 +1,165 @@
+
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>LabMate | Computer Labs</title><link rel="stylesheet" href="style.css"></head>
-<body><header class="site-header"><a class="brand" href="index.html">LabMate<span>.</span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a class="active" href="labs.html">Computer Labs</a><a href="facilities.html">Facilities</a><a href="rules.html">Rules & FAQs</a><a href="support.html">Support</a></nav></header>
-<main class="page"><p class="eyebrow">Explore spaces</p><h1>Computer labs</h1><p class="lead">A quick overview of sample university lab spaces. The details below are illustrative and should be replaced with verified information from the relevant university.</p>
-<div class="toolbar"><label for="labSearch">Search labs</label><input id="labSearch" type="search" placeholder="Try “programming” or “design”"></div>
-<div class="lab-grid" id="labList"><article class="card lab-card"><span class="tag">Sample space</span><h2>Programming Lab</h2><p>For introductory programming, coding practice and lab assignments.</p><p><strong>Typical use:</strong> C++, Python and problem-solving exercises.</p></article><article class="card lab-card"><span class="tag">Sample space</span><h2>General Computing Lab</h2><p>For document preparation, research and general computing tasks.</p><p><strong>Typical use:</strong> Office tools, browsing and coursework.</p></article><article class="card lab-card"><span class="tag">Sample space</span><h2>Design & Multimedia Lab</h2><p>For visual communication and multimedia-based coursework.</p><p><strong>Typical use:</strong> Basic graphics and presentation work.</p></article></div><p id="noResults" class="muted hidden">No matching lab found. Try another word.</p>
-<section class="note"><strong>Please note</strong><p>Lab names, software and availability are examples for this prototype, not confirmed campus facilities.</p></section></main>
-<footer><span>LabMate · Student-focused lab information</span><a href="support.html">Need help?</a></footer><script src="script.js"></script></body></html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Labs | LabMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="lab-header">
+    <div class="lab-logo">Lab<span>Mate</span></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="labs.html" class="active">Labs</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="rules.html">Rules</a>
+        <a href="support.html">Support</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="labs-hero">
+    <div>
+        <p class="eyebrow">UNIVERSITY TECHNOLOGY CENTER</p>
+        <h1>Explore Our <span>Computer Labs</span></h1>
+        <p>
+            Discover modern computing spaces designed to support
+            learning, programming, research and innovation.
+        </p>
+        <a href="#lab-details" class="lab-button">Explore Laboratories</a>
+    </div>
+
+    <img
+        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85"
+        alt="Computer workstation in a modern technology workspace">
+</section>
+
+<section class="lab-intro" id="lab-details">
+    <p class="eyebrow">OUR LEARNING SPACES</p>
+    <h2>Technology Meets Learning</h2>
+    <p>
+        LabMate provides information about university computer
+        laboratories, their equipment and the resources available
+        to students for practical learning.
+    </p>
+</section>
+
+<section class="lab-cards">
+
+    <article class="lab-card">
+        <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"
+            alt="Students working with computers">
+        <div class="lab-card-content">
+            <span class="lab-tag">01 / COMPUTING</span>
+            <h3>General Computer Lab</h3>
+            <p>
+                A learning space for basic computing, ICT practice,
+                research and everyday academic tasks.
+            </p>
+            <ul>
+                <li>Desktop computer workstations</li>
+                <li>Internet access</li>
+                <li>Keyboard, mouse and display</li>
+            </ul>
+        </div>
+    </article>
+
+    <article class="lab-card">
+        <img
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85"
+            alt="Computer technology and electronic components">
+        <div class="lab-card-content">
+            <span class="lab-tag">02 / PROGRAMMING</span>
+            <h3>Programming Lab</h3>
+            <p>
+                A dedicated learning environment for coding,
+                software development and programming practice.
+            </p>
+            <ul>
+                <li>Code editors and IDEs</li>
+                <li>C++ and Python practice</li>
+                <li>Programming assignments</li>
+            </ul>
+        </div>
+    </article>
+
+    <article class="lab-card">
+        <img
+            src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=85"
+            alt="Digital technology and network systems">
+        <div class="lab-card-content">
+            <span class="lab-tag">03 / NETWORKING</span>
+            <h3>Networking Lab</h3>
+            <p>
+                An environment for understanding computer networks,
+                connectivity and communication technologies.
+            </p>
+            <ul>
+                <li>Networking concepts</li>
+                <li>Network simulation practice</li>
+                <li>Connectivity fundamentals</li>
+            </ul>
+        </div>
+    </article>
+
+</section>
+
+<section class="equipment-section">
+    <p class="eyebrow">LAB RESOURCES</p>
+    <h2>Computer Equipment & Resources</h2>
+
+    <div class="equipment-grid">
+        <div class="equipment-item">
+            <span>▣</span>
+            <h3>Desktop Computers</h3>
+            <p>Workstations for academic and practical activities.</p>
+        </div>
+
+        <div class="equipment-item">
+            <span>⌨</span>
+            <h3>Input Devices</h3>
+            <p>Keyboards and mice for computer interaction.</p>
+        </div>
+
+        <div class="equipment-item">
+            <span>◉</span>
+            <h3>Display Screens</h3>
+            <p>Monitors for viewing and completing tasks.</p>
+        </div>
+
+        <div class="equipment-item">
+            <span>⌘</span>
+            <h3>Software Tools</h3>
+            <p>Programming and productivity applications.</p>
+        </div>
+    </div>
+</section>
+
+<section class="lab-note">
+    <h2>Learn. Practice. Innovate.</h2>
+    <p>
+        Every practical session is an opportunity to build
+        knowledge and develop technical skills.
+    </p>
+</section>
+
+</main>
+
+<footer class="lab-footer">
+    <h3>LabMate</h3>
+    <p>Your University Lab Information Portal</p>
+    <p>© 2026 LabMate | Academic Website Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
