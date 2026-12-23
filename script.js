@@ -68,3 +68,82 @@ if (supportForm) {
       : "Please review the highlighted fields and try again.";
   });
 }
+
+// =================================
+// LABMATE - JAVASCRIPT FUNCTIONALITY
+// =================================
+
+// 1. Mobile Navigation
+const menuButton = document.querySelector('.menu-btn');
+const navigation = document.querySelector('.links');
+
+if (menuButton && navigation) {
+    menuButton.addEventListener('click', function () {
+        navigation.classList.toggle('open');
+
+        const isOpen = navigation.classList.contains('open');
+        menuButton.setAttribute('aria-expanded', isOpen);
+    });
+}
+
+// 2. Laboratory Search
+const searchBox = document.querySelector('#siteSearch');
+
+if (searchBox) {
+    const labCards = document.querySelectorAll('[data-search-item]');
+    const emptyMessage = document.querySelector('.empty');
+
+    searchBox.addEventListener('input', function () {
+        const searchValue = searchBox.value.toLowerCase().trim();
+        let visibleCount = 0;
+
+        labCards.forEach(function (card) {
+            const cardText = card.textContent.toLowerCase();
+
+            if (cardText.includes(searchValue)) {
+                card.style.display = '';
+                visibleCount++;
+            } else {
+                card.style.display = 'none';
+            }
+        });
+
+        if (emptyMessage) {
+            emptyMessage.style.display =
+                visibleCount === 0 ? 'block' : 'none';
+        }
+    });
+}
+
+// 3. Support Form Validation
+const supportForm = document.querySelector('#supportForm');
+
+if (supportForm) {
+    supportForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        if (supportForm.checkValidity()) {
+            const message = document.querySelector('#formNotice');
+
+            if (message) {
+                message.style.display = 'block';
+                message.textContent =
+                    'Thank you! Your message has been recorded in this demo.';
+            }
+
+            supportForm.reset();
+        } else {
+            supportForm.reportValidity();
+        }
+    });
+}
+
+// 4. Automatic Copyright Year
+const yearElements = document.querySelectorAll('[data-year]');
+
+yearElements.forEach(function (element) {
+    element.textContent = new Date().getFullYear();
+});
+
+console.log('LabMate JavaScript loaded successfully!');
+
